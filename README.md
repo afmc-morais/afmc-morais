@@ -1,5 +1,4 @@
 # André Felipe Morais
-https://github.com/afmc-morais/afmc-morais/blob/main/README.md
 QA Automation Engineer focused on building reliable and scalable systems.
 
 ## About Me
