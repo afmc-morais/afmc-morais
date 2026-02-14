@@ -1,16 +1,28 @@
-## Hi there 👋
+# André Felipe Morais
+https://github.com/afmc-morais/afmc-morais/blob/main/README.md
+QA Automation Engineer focused on building reliable and scalable systems.
 
-<!--
-**afmc-morais/afmc-morais** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- 5+ years in Software Quality Assurance
+- Test Automation Specialist
+- Experience with Web, APIs and enterprise systems
+- Focused on reliability, risk mitigation and CI/CD integration
 
-Here are some ideas to get you started:
+## Tech Stack
+- Cypress
+- Selenium
+- Postman
+- REST API Testing
+- JavaScript
+- SQL
+- CI/CD
+- Git & Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Improving
+- Advanced test automation architecture
+- Playwright
+- Performance testing concepts
+- Risk-based testing strategies
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/afmcmorais
