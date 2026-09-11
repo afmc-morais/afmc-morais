@@ -9,7 +9,7 @@ QA Automation Engineer focused on building reliable and scalable systems.
 
 ## Tech Stack
 - Cypress
-- Selenium
+- Playwright
 - Postman
 - REST API Testing
 - JavaScript
